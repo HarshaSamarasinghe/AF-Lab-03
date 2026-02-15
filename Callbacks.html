@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AF Lab 3 - IT23342958</title>
+</head>
+<body>
+
+
+<script>
+
+//A callback is a function passed as an argument to another
+
+function greeting(name) {
+    alert(`Hello, ${name}`);
+}
+function processUserInput(callback) {
+const name = prompt("Please enter your name.");
+callback(name);
+}
+processUserInput(greeting);
+</script>
+
+</body>
+
+</html>
